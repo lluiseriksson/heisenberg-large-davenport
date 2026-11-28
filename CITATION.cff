@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, Lean 4 formalization, or verification code, please cite it as below."
+title: "On the Large Davenport Constant of the Finite Heisenberg Group"
+version: "1.0.0"
+date-released: "2026-11-28"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+    orcid: "https://orcid.org/0009-0006-7494-9040"
+repository-code: "https://github.com/lluiseriksson/heisenberg-large-davenport"
+url: "https://github.com/lluiseriksson/heisenberg-large-davenport"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - zero-sum theory
+  - large Davenport constant
+  - finite Heisenberg group
+  - Loewy length
+  - Lean 4
