@@ -1,11 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this manuscript, Lean 4 formalization, or verification code, please cite it as below."
 title: "On the Large Davenport Constant of the Finite Heisenberg Group"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-11-28"
 authors:
   - family-names: "Eriksson"
     given-names: "Lluis"
+    email: "editor@airr.science"
     orcid: "https://orcid.org/0009-0006-7494-9040"
 repository-code: "https://github.com/lluiseriksson/heisenberg-large-davenport"
 url: "https://github.com/lluiseriksson/heisenberg-large-davenport"
