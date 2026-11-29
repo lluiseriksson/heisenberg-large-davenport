@@ -7,7 +7,6 @@ authors:
   - family-names: "Eriksson"
     given-names: "Lluis"
     email: "editor@airr.science"
-    orcid: "https://orcid.org/0009-0006-7494-9040"
 repository-code: "https://github.com/lluiseriksson/heisenberg-large-davenport"
 url: "https://github.com/lluiseriksson/heisenberg-large-davenport"
 license:
