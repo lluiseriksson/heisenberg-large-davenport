@@ -1,6 +1,6 @@
 # On the Large Davenport Constant of the Finite Heisenberg Group
 
-**Author:** Lluis Eriksson ([ORCID: 0009-0006-7494-9040](https://orcid.org/0009-0006-7494-9040), `editor@airr.science`)  
+**Author:** Lluis Eriksson (`editor@airr.science`)  
 **Licenses:** Code & Lean 4 formalization under [MIT](LICENSES/MIT.txt); manuscript under [CC-BY-4.0](LICENSES/CC-BY-4.0.txt).
 
 ## Summary of Results
